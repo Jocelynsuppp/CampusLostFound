@@ -1,11 +1,8 @@
-Before starting the project,
-please open the Terminal in PyCharm and install the following libraries
+# Graphical User Interface
+flet
 
-1. Streamlit (dashboard)
-pip install streamlit
+# Dashboard Data Visualisation
+matplotlib
 
-2. flet (GUI)
-pip install flet
-
-3. Superbase
-pip install supabase
+# Cloud Database and Authentication
+supabase==2.34.3
