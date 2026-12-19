@@ -1,0 +1,11 @@
+Before starting the project,
+please open the Terminal in PyCharm and install the following libraries
+
+1. Streamlit (dashboard)
+pip install streamlit
+
+2. flet (GUI)
+pip install flet
+
+3. Superbase
+pip install supabase
